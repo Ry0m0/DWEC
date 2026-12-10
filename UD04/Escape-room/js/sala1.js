@@ -33,7 +33,8 @@ console.log("Copia de la caja:", copiaCaja);
 try {
     mensaje.textContent = "Pista: " + caja.secreto.pista;  // mostramos la pista
 } catch (error) {
-    console.log("Error:", error.message);                  // si falla, mostramos el error en consola
+    console.log("Error:", error.message);                  // mostramos el error en consola
+    document.title = "Error en la sala";                   // y cambiamos el título de la pestaña
 }
 
 // Cuando se pulsa "Comprobar"
