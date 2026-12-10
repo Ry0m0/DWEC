@@ -24,3 +24,18 @@ export class Cerradura {
         return Cerradura.totalCreadas;
     }
 }
+
+
+// CLASE HIJA: hereda de Cerradura
+export class CerraduraDoble extends Cerradura {
+    #segundoCodigo;               // propiedad privada propia 
+
+    constructor(codigo1, codigo2) {
+        super(codigo1);           // llama al constructor del padre
+        this.#segundoCodigo = codigo2;
+    }
+
+    probarDoble(intento1, intento2) {
+        return this.probar(intento1) && intento2.trim() === this.#segundoCodigo;
+    }
+}
